@@ -1,6 +1,4 @@
-# Healthcare Fraud Detection API (Render-ready)
-
-FastAPI service that trains and serves a **soft-voting ensemble** (Logistic Regression + Random Forest) for claim-level fraud scoring from **JSON tabular features**.
+# Healthcare Fraud Detection API 
 
 ## Endpoints
 - `GET /` and `GET /health` → `{"status":"ok"}`
@@ -19,12 +17,10 @@ FastAPI service that trains and serves a **soft-voting ensemble** (Logistic Regr
 { "features": { "claim_amount": 950, "patient_age": 58, "num_procedures": 2, "provider_risk": 0.4 } }
 ```
 
-## Deploy on Render
+## Deploy 
 **Start command**
 ```
 uvicorn app:app --host 0.0.0.0 --port $PORT
 ```
 After deploy, call `/train` once with your JSON records, then use `/predict`.
 
-## Notes
-- Generic schema using `DictVectorizer` — works with your existing paper’s tabular features without exposing dataset details.
