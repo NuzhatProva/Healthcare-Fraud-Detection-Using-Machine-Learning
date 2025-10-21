@@ -1,7 +1,10 @@
 # Healthcare Fraud Detection API 
+An advanced fraud detection framework designed to identify anomalous healthcare claim patterns using multi-layer ensemble learning and explainable AI techniques. The system integrates Gradient Boosting Machines, Random Forests, XGBoost, and Isolation Forest models, enriched with SHAP-based interpretability and feature attribution analysis. It processes heterogeneous claim data—encompassing patient, provider, and cost-risk attributes—to generate probabilistic inferences, support adaptive model retraining, and perform behavioral risk profiling. Implemented with FastAPI and containerized for high-throughput inference, this framework represents a scalable, data-centric approach to fraud analytics and predictive healthcare intelligence.
 
 ## Endpoints
-- `GET /` and `GET /health` → `{"status":"ok"}`
+
+'POST' /'train' → accepts structured healthcare claim datasets for supervised learning and ensemble model retraining
+
 - `POST /train` → body:
 ```json
 {
@@ -22,5 +25,5 @@
 ```
 uvicorn app:app --host 0.0.0.0 --port $PORT
 ```
-After deploy, call `/train` once with your JSON records, then use `/predict`.
+After deploy, call `/train` once with JSON records, then use `/predict`.
 
