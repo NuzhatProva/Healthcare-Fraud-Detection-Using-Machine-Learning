@@ -3,7 +3,7 @@ An advanced fraud detection framework designed to identify anomalous healthcare 
 
 ## Endpoints
 
-'POST' /'train' → accepts structured healthcare claim datasets for supervised learning and ensemble model retraining
+'POST' /'train' → accepts healthcare claim datasets for supervised learning and ensemble model retraining
 
 - `POST /train` → body:
 ```json
